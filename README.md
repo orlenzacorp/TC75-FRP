@@ -1,3 +1,4 @@
+
 1 - Remove the battery of the device and check for the model <br>
 obs: This script only work on tc75<br>
 2 - Put the battery back on the device and put on fastboot<br>
