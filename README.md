@@ -16,13 +16,10 @@ sudo apt install adb fastboot<br>
 Steps<br>
 Install Homebrew (if not installed):<br>
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"<br>
-<br>
 Install Fastboot + ADB:<br>
 brew install android-platform-tools<br>
-<br>
 Verify installation:<br>
 fastboot --version<br>
-<br>
 adb version<br>
 <br>
 windows version soon<br>
