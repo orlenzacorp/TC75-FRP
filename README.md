@@ -1,7 +1,7 @@
-1 - Remove the battery of the device and check for the model
+1 - Remove the battery of the device and check for the model <br>
 obs: This script only work on tc75
 2 - Put the battery back on the device and put on fastboot
-Press and hold Power + Volume Up
+Press and hold Power + Volume Down
 3 - Device in fast boot plug the device usb cable to your pc (linux/mac)
 obs: It take 3s and its done
 
